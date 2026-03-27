@@ -6,7 +6,7 @@ Somos un espacio de aprendizaje y creatividad donde estudiantes apasionados por 
 
 
 ## Misión
-Fomentar el interés por la tecnología mediante la construcción de robots y proyectos innovadores que impulsen el aprendizaje práctico.
+Fomentar mucho mas el interes a la mecatronica, ser un espacio social y oseo, representar a la Biblioteca EPM en el ambito de la robotica atravez de los jovenes inspirados por la tecnología.
 
 ## Visión
 Convertirnos en un referente regional en innovación tecnológica, formando jóvenes capaces de transformar la sociedad a través de la robótica.
