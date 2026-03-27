@@ -1,4 +1,4 @@
-<img width="1700" height="70" alt="Banner para Linkedin desarrollador web moderno azul verde (1700 x 400 px) (1700 x 100 px)" src="https://github.com/user-attachments/assets/38635507-945b-4a7a-9730-6c46ecf6296d" />
+<img width="1700" height="50" alt="Banner para Linkedin desarrollador web moderno azul verde (1700 x 400 px) (1700 x 100 px)" src="https://github.com/user-attachments/assets/38635507-945b-4a7a-9730-6c46ecf6296d" />
 
 ***
 ## Descripcion
