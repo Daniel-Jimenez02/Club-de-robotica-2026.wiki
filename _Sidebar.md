@@ -1,1 +1,1 @@
-.
+Interactua con las diferentes paginas de la Wiki!
