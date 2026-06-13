@@ -2,8 +2,8 @@
 
 ***
 
-## **Para hacer un correcto uso del GITHUB de Roboticados, tenemos que indicar según lo que necesitas. Guíate atravez del índice del panel de la derecha.**
+### **Para hacer un correcto uso del GITHUB de Roboticados, tenemos que indicar según lo que necesitas. Guíate atravez del índice del panel de la derecha.**
 
 ***
 
-- **Como realizar correctamente las bitacoras.**
+## **Como realizar correctamente las bitacoras.**
