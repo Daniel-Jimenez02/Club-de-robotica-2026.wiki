@@ -1,6 +1,7 @@
 <img width="1700" height="55" alt="Banner para Linkedin desarrollador web moderno azul verde (1700 x 400 px) (1700 x 100 px)" src="https://github.com/user-attachments/assets/38635507-945b-4a7a-9730-6c46ecf6296d" />
 
 ***
+Director del club: Daniel Jiménez Estrada
 ## Descripcion
 Somos un espacio de aprendizaje y creatividad donde estudiantes apasionados por la tecnología desarrollan proyectos de robótica, programación y electrónica.
 
@@ -25,12 +26,16 @@ Convertirnos en un referente regional en innovación tecnológica, formando jóv
 * Aprendizaje de lenguajes de programación y nuevos métodos de pensamiento.
 * Compartir con otras personas experiencias inolvidables.
 
-## Organización
-Presidente/Coordinador:
-
-Director del club: Daniel Jiménez Estrada
-
-Miembros Activos: 
-
+## Participaciones
+1. Robojam: 
+   * Colombia: Presencial 2024-2026 -- Virtual 2024
+   * All Stars: Presencial-Virtual 2024
+2. WRO:
+   * Regional Antioquia UPB 2026
+3. IYRC:
+   * (Lugar) 2024
+4. Biblioteca EPM:
+   * SUMO: 1er, 2do, 3ra 2024-2026
+   * Seguidor de linea velocista 2025
 
 > Esta información puede ligarse a información errónea y a cambios constantes.
