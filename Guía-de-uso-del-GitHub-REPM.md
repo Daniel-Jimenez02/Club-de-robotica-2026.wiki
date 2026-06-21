@@ -18,4 +18,30 @@ haciendo click en <img width="60" height="23" alt="image" src="https://github.co
 > [!NOTE]
 > No pongas categoria, nombre del equipo ni lugares, solamente centrado en la competencia y el año.
 
-2. Despues de tener todo creado dentro de la carpeta 
+2. Dentro del archivo de texto en el recuadro inferior vamos a escribir nuestra bitácora segun un reglamento que se ubica en la WIKI. [Clic aqui para redirigirse](https://github.com/Daniel-Jimenez02/Club-de-robotica-2026/wiki/Reglamento#bit%C3%A1cora-t%C3%A9cnica-plantilla-m%C3%ADnima).
+
+> [!NOTE]
+> Este se usaría para realizar por lo menos la primer bitácora.
+
+También puedes hacer una bitácora así:
+
+***
+
+-------------------------------------------------------------BITACORA 6---------------------------------------------------------------
+
+**21/04/2026**
+
+**Reto**: WRO Colombia UPB - **Categoria**: RoboMission 
+
+**Equipo**: Adrian Navarro, Lorenzo Montoya
+
+* **Objetivo**: (Que quieres cumplir hoy)
+
+* **Esquema**: (Pantallazo de algún esquema en Fritzing o dibujo) o (Fotografia del robot en el momento de como esta si este ya esta armado)
+
+* **Codigo**: (Puedes colocar el nombre oficial del archivo (Con su respectivo nombre reglamentado) e indicar donde se ubica)
+
+* **Reflexion**: (Este se coloca al final de clase, indicando si se cumplio los objetivos, si se fallo en algo, si se necesita algo para la
+                   proxima clase, etc)
+
+
