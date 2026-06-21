@@ -1,5 +1,5 @@
 
-<img width="1700" height="64" alt="Diseño sin título" src="https://github.com/user-attachments/assets/d6328023-e3ce-4abc-a07a-0a53b45729c2" />
+<img width="1700" height="60" alt="Diseño sin título" src="https://github.com/user-attachments/assets/d6328023-e3ce-4abc-a07a-0a53b45729c2" />
 
 
 ## Optimizar el desempeño competitivo del club mediante análisis de reglamentos, diseño iterativo de mejoras, implementación técnica, evaluación con métricas y ajuste estratégico continuo.
