@@ -2,16 +2,15 @@
 
 ***
 Director del club: Daniel Jiménez Estrada
+
 ## Descripcion
 Somos un espacio de aprendizaje y creatividad donde estudiantes apasionados por la tecnología desarrollan proyectos de robótica, programación y electrónica.
-
 
 ## Misión
 Fomentar mucho mas el interes a la mecatronica, ser un espacio social y oseo, representar a la Biblioteca EPM en el ambito de la robotica atravez de los jovenes inspirados por la tecnología.
 
 ## Visión
 Convertirnos en un referente regional en innovación tecnológica, formando jóvenes capaces de transformar la sociedad a través de la robótica.
-
 
 ## Objetivos
 * Promover el aprendizaje de robótica y programación.
@@ -25,6 +24,9 @@ Convertirnos en un referente regional en innovación tecnológica, formando jóv
 * Participación en competencias y ferias.
 * Aprendizaje de lenguajes de programación y nuevos métodos de pensamiento.
 * Compartir con otras personas experiencias inolvidables.
+
+## ¿Para que esta este GITHUB?
+ Nuestro GITHUB tiene como propósito tener una organización dentro del club, como archivos, documentos, códigos, etc. Esto se suma tambien al almacenamiento ya que este funcionaba antes en Drive-Google pero generaba complicaciones que no aportaban al club, GITHUB es mas útil ya que hace mas fácil ver códigos y múltiples funciones muy útiles.
 
 ## Participaciones
 1. Robojam: 
