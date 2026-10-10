@@ -37,7 +37,15 @@ Convertirnos en un referente regional en innovación tecnológica, formando jóv
 3. IYRC:
    * (Lugar) 2024
 4. Biblioteca EPM:
-   * SUMO: 1er, 2do, 3ra 2024-2026
-   * Seguidor de linea velocista 2025
+   * SUMO: 1er, 2do, 3ra versión 2024-2026
+   * Seguidor de linea velocista 2025-2026
+5. Museo del Agua Desafíos:
+   * Desafío científico - 2024
+   * Desafío STEM (Competencia): XRP Orbit Odyssey 2026
+6. Pascual Bravo:
+   * Reto fuego 2024, 2026
+   * Sumo 2026
+   * Seguidor de linea 2026
+
 
 > Esta información puede ligarse a información errónea y a cambios constantes.
