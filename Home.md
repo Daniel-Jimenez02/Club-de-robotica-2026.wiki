@@ -2,8 +2,6 @@
 
 
 ***
-# Roboticados EPM
-
 Repositorio oficial del Club de Robótica Roboticados EPM, un espacio de formación tecnológica de la Biblioteca EPM, perteneciente al Ecosistema de Robótica de la Fundación EPM.
 
 ## Sobre el club
