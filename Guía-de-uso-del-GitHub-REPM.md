@@ -23,9 +23,9 @@ haciendo click en <img width="60" height="23" alt="image" src="https://github.co
 > [!NOTE]
 > Este se usaría para realizar como primer bitácora o cuando se empieza a trabajar para una nueva competencia (materiales, etc.).
 
-Estas serian las bitácoras generales que solo indicarían que se trabajo, o cuando es teórico
-
 ***
+
+Estas serian las bitácoras generales que solo indicarían que se trabajo, o cuando es teórico:
 
 -------------------------------------------------------------BITACORA 6---------------------------------------------------------------
 
