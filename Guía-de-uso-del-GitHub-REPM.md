@@ -21,9 +21,9 @@ haciendo click en <img width="60" height="23" alt="image" src="https://github.co
 2. Dentro del archivo de texto en el recuadro inferior vamos a escribir nuestra bitácora segun un reglamento que se ubica en la WIKI. [Clic aqui para redirigirse](https://github.com/Daniel-Jimenez02/Club-de-robotica-2026/wiki/Reglamento#bit%C3%A1cora-t%C3%A9cnica-plantilla-m%C3%ADnima).
 
 > [!NOTE]
-> Este se usaría para realizar por lo menos la primer bitácora.
+> Este se usaría para realizar como primer bitácora o cuando se empieza a trabajar para una nueva competencia (materiales, etc.).
 
-También puedes hacer una bitácora así:
+Estas serian las bitácoras generales que solo indicarían que se trabajo, o cuando es teórico
 
 ***
 
